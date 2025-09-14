@@ -1,0 +1,69 @@
+Project Title: Premium Photography & Photo Editing Studio Website
+
+Objective: To create a high-end, visually stunning website that primarily showcases my exceptional photo editing skills to attract premium clients. The website must function flawlessly on both desktop and mobile devices.
+
+1. Design Language & Aesthetics:
+
+Style: Modern, minimalist, and luxurious. The focus should be on the visuals (my work). Use plenty of negative space to let the content breathe.
+
+Color Palette: A sophisticated and classy combination of:
+
+Primary Background: Dark Charcoal Grey or Jet Black (#121212 or #000000). This will make the photos pop.
+
+Primary Text & Highlights: Clean White (#FFFFFF).
+
+Primary Accent Color: A bold, elegant Crimson Red (#DC143C or #FF2400) for buttons, key headings, and interactive elements to create energy and draw attention.
+
+Secondary Accent Color: A deep, trustworthy Navy Blue (#000080 or #0A1172) for secondary buttons, borders, and background variations to add depth and professionalism.
+
+Typography: Use a clean, modern sans-serif font family (e.g., Poppins, Montserrat, or Inter). Use font weights (Light, Regular, Bold) to create a clear visual hierarchy.
+
+Animations: Smooth, subtle, and professional animations only. Examples:
+
+Fade-in animations for sections as the user scrolls down (scroll-triggered).
+
+Smooth hover effects on buttons and portfolio items (e.g., color shift, slight lift).
+
+A dynamic, interactive portfolio gallery (see section 4).
+
+2. Key Website Sections:
+
+Hero Section: Full-screen section with a captivating, before-and-after image slider showcasing your best editing work. Overlay a bold tagline (e.g., "Transforming Pixels into Emotion") and a strong Call-to-Action button ("View My Portfolio").
+
+About Us: A concise section with a professional headshot and a compelling story about your passion, expertise, and unique approach to photo editing. Focus on the value you provide to clients.
+
+Services: Detail the services you offer (e.g., Portrait Retouching, Wedding Photo Editing, Commercial Photo Editing, Color Grading). Use elegant icons alongside each service description.
+
+Portfolio / My Work (The Most Important Section): This must be a high-impact, interactive gallery. Implement a filterable grid (e.g., filters for: All, Weddings, Portraits, Commercial). Each portfolio item should open in a lightbox modal for full-screen viewing. Consider a before/after slider on individual portfolio items to directly showcase your skill.
+
+Testimonials: A carousel slider displaying reviews from happy clients. Include their name, photo, and profession for authenticity.
+
+My Process: A simple, 3-4 step timeline (e.g., 1. Upload Your Photos, 2. I Edit, 3. Review & Approve, 4. Receive Final Shots) to build trust and set expectations.
+
+Contact Us: A clean contact form (Name, Email, Message, Upload Sample Photos button) alongside your business email and social media links. Integrate a map if you have a physical location.
+
+3. Technical Requirements:
+
+Fully Responsive: The website must adapt perfectly to all screen sizes (desktop, tablet, mobile). Test on multiple devices.
+
+Performance: Optimize all images (WebP format) for fast loading speeds. Slow websites lose clients.
+
+SEO Basics: The site structure should be built with best practices for search engines (SEO) in mind (clean code, proper heading tags, alt tags for all images).
+
+4. Deliverables:
+A fully functional, published website that is fast, secure, and meets all the above criteria.
+add my studio locaton option to pepole see my studio location
+when i am scroling down and up my website so show animation all times
+mack all buttion and option workebl
+view full porfolio is not worked please fix this and mack work after click this button so show full portfolio
+https://enzostvs-deepsite.hf.space/projects/new# this button not works
+website name is Saini Image Lab
+About Saini Image Lab change this image
+About Saini Image Lab change this image
+About Saini Image Lab change this image
+goods
+Commercial Editing change into video editing reel,wedding,short for youtube
+change theam color 
+Drag & drop or click to upload
+
+JPEG, PNG up to 10MB change this 10mb into 2gb
